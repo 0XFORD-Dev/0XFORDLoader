@@ -5,7 +5,7 @@ local Window = OasisUI:CreateWindow({
     Subtitle = "Rojek Simulator",
     Tags = { { Text = "Versi 0.1", Color = Color3.fromRGB(70, 200, 120) } },
     Folder = "0XFORD",
-    Theme = "Sapphire",
+    Theme = "Obsidian",
     Settings = true,
     AutoLoad = true,
     AutoSave = false,
